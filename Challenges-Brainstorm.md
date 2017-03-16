@@ -1,3 +1,3 @@
 - **Set Up a Web Development Environment**: Set up a web development environment (text editor, local server, ngrok), or use CodePen.
 - **Play with Hello WebVR**: Open the Hello WebVR scene and play with basic values (color, position, rotate, scale). Try out on desktop and mobile.
-- **Open the Inspector**: Hit *<ctrl> + <alt> + i* and explore the Inspector.
+- **Open the Inspector**: Hit `<ctrl> + <alt> + i` and explore the Inspector.
