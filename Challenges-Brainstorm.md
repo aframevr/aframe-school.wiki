@@ -2,10 +2,13 @@
 - **Play with Hello WebVR**: Open the Hello WebVR scene and play with basic values (color, position, rotate, scale). Try out on desktop and mobile.
 - **Open the Inspector**: Hit `<ctrl> + <alt> + i` and explore the Inspector on the Hello Metaverse scene.
 - **Add Primitives**: Add various primitives and meshes such as boxes, cylinders, spheres, torus knots.
-- **Decompose Primitives to Components**: Add meshes using the underlying entity-component pattern.
 - **Add a Basic Sky**: Add a colored background sky.
 - **Add a Textured Sky**: Add a textured background sky using one of the sample images. Try equirectangular photos from Flickr. Then use the semi-skysphere we use in many of our demos.
 - **Add a Basic Ground**: Add a box as the ground.
 - **Add a Textured Ground**: Use sample images to provide texture to the ground or from Google Images. Play with repeat values.
-- **Add a Model**
-- **Hand Interactions**, Hand Controls, Raycaster selection...
+- **Decompose to Components**: Add meshes using the underlying entity-component pattern.
+- **Use the Registry**: Add some components from the Registry such as `particle-system`, `mountain`, or `rain`.
+- **Add a Model**: With OBJ and glTF models.
+- **Add Hands**: Add hands using hand-controls.
+- **Add Basic Hand Interactions**: Using `controller-cursor` component.
+- **Add Hand Collisions**: Using `aabb-collider` component.
