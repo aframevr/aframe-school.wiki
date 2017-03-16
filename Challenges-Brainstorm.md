@@ -2,6 +2,9 @@
 - **Play with Hello WebVR**: Open the Hello WebVR scene and play with basic values (color, position, rotate, scale). Try out on desktop and mobile.
 - **Open the Inspector**: Hit `<ctrl> + <alt> + i` and explore the Inspector on the Hello Metaverse scene.
 - **Add Primitives**: Add various primitives and meshes such as boxes, cylinders, spheres, torus knots.
-- **Add a Colored Sky**: Add a colored background sky.
+- **Decompose Primitives to Components**: Add meshes using the underlying entity-component pattern.
+- **Add a Basic Sky**: Add a colored background sky.
 - **Add a Textured Sky**: Add a textured background sky using one of the sample images. Try equirectangular photos from Flickr. Then use the semi-skysphere we use in many of our demos.
-- **Add a Ground**: Add a box as the ground.
+- **Add a Basic Ground**: Add a box as the ground.
+- **Add a Textured Ground**: Use sample images to provide texture to the ground or from Google Images. Play with repeat values.
+- **Add a Model**
