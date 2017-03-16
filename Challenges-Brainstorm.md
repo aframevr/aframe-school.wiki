@@ -8,3 +8,4 @@
 - **Add a Basic Ground**: Add a box as the ground.
 - **Add a Textured Ground**: Use sample images to provide texture to the ground or from Google Images. Play with repeat values.
 - **Add a Model**
+- **Hand Interactions**, Hand Controls, Raycaster selection...
