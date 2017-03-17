@@ -1,1 +1,1 @@
-Welcome to the aframe-workshop-kit wiki!
+Welcome to the aframe-workshop wiki!
