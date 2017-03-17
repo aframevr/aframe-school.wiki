@@ -7,7 +7,7 @@
 - [ ] **Add a Textured Ground**: Use sample images to provide texture to the ground or from Google Images. Play with repeat values.
 - [x] **Add Primitives**: Add various primitives and meshes such as boxes, cylinders, spheres, torus knots.
 - [ ] **Texture the Meshes**: Add textures to meshes.
-- [ ] **Decompose to Components**: Add meshes using the underlying entity-component pattern.
+- [x] **Decompose to Components**: Add meshes using the underlying entity-component pattern.
 - [ ] **Use the Registry**: Add some components from the Registry such as `particle-system`, `mountain`, or `rain`.
 - [ ] **Add a Model**: With OBJ and glTF models.
 - [ ] **Use JavaScript DOM APIs**: Create, update, remove entities.
