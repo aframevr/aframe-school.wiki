@@ -15,3 +15,4 @@
 - [ ] **Add Hands**: Add hands using hand-controls.
 - [ ] **Add Basic Hand Interactions**: Using `controller-cursor` component.
 - [ ] **Add Hand Collisions**: Using `aabb-collider` component.
+- [ ] **Deploy Web Application**
