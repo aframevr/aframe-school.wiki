@@ -6,13 +6,13 @@
 - [ ] **Add a Basic Ground**: Add a box as the ground.
 - [ ] **Add a Textured Ground**: Use sample images to provide texture to the ground or from Google Images. Play with repeat values.
 - [x] **Add Primitives**: Add various primitives and meshes such as boxes, cylinders, spheres, torus knots.
-- [ ] **Texture the Meshes**: Add textures to meshes.
+- [x] **Texture the Meshes**: Add textures to meshes.
 - [x] **Decompose to Components**: Add meshes using the underlying entity-component pattern.
-- [ ] **Use the Registry**: Add some components from the Registry such as `particle-system`, `mountain`, or `rain`.
+- [x] **Use the Registry**: Add some components from the Registry such as `particle-system`, `mountain`, or `rain`.
 - [ ] **Add a Model**: With OBJ and glTF models.
-- [ ] **Use JavaScript DOM APIs**: Create, update, remove entities.
-- [ ] **Add Gaze Cursor With Interaction**: Using `cursor` component with an event listener on a mesh to change its color.
-- [ ] **Add Hands**: Add hands using hand-controls.
+- [x] **Use JavaScript DOM APIs**: Create, update, remove entities.
+- [x] **Add Gaze Cursor With Interaction**: Using `cursor` component with an event listener on a mesh to change its color.
+- [x] **Add Hands**: Add hands using hand-controls.
 - [ ] **Add Basic Hand Interactions**: Using `controller-cursor` component.
 - [ ] **Add Hand Collisions**: Using `aabb-collider` component.
-- [ ] **Deploy Web Application**
+- [x] **Deploy Web Application**
